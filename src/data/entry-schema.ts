@@ -54,6 +54,10 @@ const argument = common.extend({
   status: z.enum(["explained", "defused", "disputed", "unreconciled"]),
   claimA: text,
   claimB: text,
+  // Optional third claim for a triad: three claims that each seem true but cannot all be.
+  claimC: text.optional(),
+  // Overrides the labels a status gives the claims (see src/data/claims.ts).
+  claimFraming: z.enum(["model"]).optional(),
   // Sidebar: what assumption fails, and the status note.
   whatBreaks: text,
   statusNote: text,
