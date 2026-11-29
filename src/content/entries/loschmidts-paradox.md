@@ -11,7 +11,7 @@ noMaths: true
 sourcesVerified: true
 problem: "If the laws of motion work the same forwards and backwards, why does time seem to run in only one direction?"
 claimA: "The laws of motion work the same forwards and backwards, so on their own they don’t make entropy rise in either direction."
-claimB: "In everyday systems, entropy almost always rises towards the future."
+claimB: "In everyday isolated systems, entropy almost always rises towards the future."
 claimFraming: tension
 whatBreaks: "The contested choice is between treating the second law as only very likely, and explaining the one-way direction through the special state the universe began in."
 statusNote: "the time-symmetric laws do not explain the arrow of time on their own. Approaches say reversing molecules would raise entropy elsewhere, that the universe began in a very low-entropy state, or that large-scale dynamics produce irreversibility."
