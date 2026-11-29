@@ -18,7 +18,7 @@ order: 120
 sourcesVerified: true
 problem: "If every number describable in English is on a list, can English describe a number missing from it?"
 claimA: "English gives a precise, fixed test for which phrases define a number, even phrases about that test itself."
-claimB: "Using that test, a short English recipe defines a number different from every number on the list."
+claimB: "If such a test existed, a short English recipe could use it to define a number different from every number on the list."
 whatBreaks: "The assumption that English can precisely identify all its own number definitions, including definitions about that very list."
 statusNote: "the contradiction rules out the assumed test for English definitions. The trick that makes a number differ from every listed number is sound."
 setup: "Some phrases define numbers exactly, such as “one divided by three”. List all finite English phrases, shortest first and alphabetically within each length. Keep only those that define a number. This seems to give a list of every number that English can describe."
