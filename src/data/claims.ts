@@ -1,6 +1,12 @@
 import type { Status } from "./status"
 
-export const claimFramings = ["tension", "correction", "positions", "model", "expectation"] as const
+export const claimFramings = [
+  "tension",
+  "correction",
+  "positions",
+  "model",
+  "expectation",
+] as const
 type ClaimFraming = (typeof claimFramings)[number]
 
 type ClaimFields = { status: Status; claimFraming?: ClaimFraming; claimC?: string }
