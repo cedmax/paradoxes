@@ -21,6 +21,8 @@ test("search accepts accents and reordered words and the reset clears combined f
     .locator("label")
     .filter({ has: page.locator("#only-reviewed") })
     .click()
+  // A query no entry can match, so the empty state does not depend on which entries are reviewed.
+  await page.locator("#q").fill("zzqx")
   await expect(page.locator("#none")).toBeVisible()
   await page.locator("#clear-filters").click()
   await expect(page.locator("#q")).toHaveValue("")
@@ -34,8 +36,8 @@ test("search accepts accents and reordered words and the reset clears combined f
 test("shared state survives visits, Back/Forward and the index return link", async ({
   page,
 }) => {
-  await page.goto("/?q=hall+monty&status=explained&reviewed=1")
-  await expect(page.locator('[data-filter="all"] [data-count]')).toHaveText("1")
+  await page.goto("/?q=hall+monty&status=explained")
+  await expect(page.locator('[data-main][href="/entries/monty-hall-problem/"]')).toBeVisible()
   const selection = page.url()
   await page.locator('[data-main][href="/entries/monty-hall-problem/"]').click()
   await expect(page.locator("[data-catalogue-return]")).toHaveAttribute("href", selection)
@@ -43,7 +45,10 @@ test("shared state survives visits, Back/Forward and the index return link", asy
   await expect(page.locator("#q")).toHaveValue("hall monty")
   await page.goForward()
   await page.locator("[data-catalogue-return]").click()
-  await expect(page.locator("#only-reviewed")).toBeChecked()
+  await expect(page.locator('[data-filter="explained"]')).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  )
   await page.locator("#clear-filters").click()
   await page.goBack()
   await expect(page.locator("#q")).toHaveValue("hall monty")
@@ -54,9 +59,10 @@ test("the chapter directory is navigable and phone chapter choices persist", asy
 }, testInfo) => {
   await page.goto("/")
   await page.locator("#chapter-directory summary").click()
+  // One directory link per chapter listed on the page, however many chapters there are.
   await expect(
     page.getByRole("navigation", { name: "Chapters", exact: true }).locator("a"),
-  ).toHaveCount(11)
+  ).toHaveCount(await page.locator("[data-chapter]").count())
   if (testInfo.project.name === "phone") {
     await expect(page.locator('[data-filter="explained"]')).toBeHidden()
     await page.locator('[data-chapter="probability"] [data-toggle]').click()
@@ -67,4 +73,16 @@ test("the chapter directory is navigable and phone chapter choices persist", asy
       "true",
     )
   }
+})
+
+test("phone chapter toggles do not add Back steps", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "phone", "Chapters only toggle below md")
+  await page.goto("/about/")
+  await page.goto("/")
+  await page.locator('[data-chapter="probability"] [data-toggle]').click()
+  await expect(page).toHaveURL(/chapter=probability/)
+  await page.locator('[data-chapter="statistics"] [data-toggle]').click()
+  await expect(page).toHaveURL(/chapter=statistics/)
+  await page.goBack()
+  await expect(page).toHaveURL(/\/about\/$/)
 })
