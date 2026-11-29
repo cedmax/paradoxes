@@ -19,8 +19,8 @@ simplification: "heavy"
 noMaths: true
 sourcesVerified: true
 problem: "Is there a fair way to turn everyone's rankings of three or more options into one ranking for the group?"
-claimA: "A voting rule that fairly combines rankings of three or more options must exist."
-claimB: "Any rule for three or more options that takes every set of rankings and ranks consistently, respects unanimity and ignores irrelevant options, gives one voter total control."
+claimA: "A voting rule should be able to combine any rankings consistently, respect unanimity, ignore irrelevant options and avoid dictatorship."
+claimB: "For three or more options and finitely many voters, any rule meeting those other demands gives one voter total control."
 claimFraming: correction
 whatBreaks: "The hope that a ranking rule can meet every demand. The theorem settles the clash; it does not settle which demand fairness requires giving up."
 statusNote: "the theorem itself is proved, so each way out drops a demand: allowing only some patterns of preference, allowing ties that need not carry through, letting other options matter, or asking people to grade rather than rank."

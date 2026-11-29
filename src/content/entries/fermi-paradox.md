@@ -10,7 +10,7 @@ sourcesVerified: true
 reviewed: true
 problem: "If the galaxy is so big and so old, where is everybody?"
 claimA: "If intelligent civilisations are common and spread or make themselves visible, we should have found some sign of them."
-claimB: "No confirmed sign of it has been found."
+claimB: "No confirmed sign of them has been found."
 claimFraming: expectation
 whatBreaks: "Guesses about how common intelligent life is, and how it behaves."
 statusNote: "the main answers are that life or intelligence is rare, that civilisations do not last, or that they exist but cannot be seen. With one known case of life, none has been established."

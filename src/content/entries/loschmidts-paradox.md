@@ -10,7 +10,7 @@ simplification: heavy
 noMaths: true
 sourcesVerified: true
 problem: "If the laws of motion work the same forwards and backwards, why does time seem to run in only one direction?"
-claimA: "Time-reversible laws allow entropy to fall along the reverse of any entropy-increasing history."
+claimA: "Time-reversible laws permit both an entropy-increasing history and its reverse, without themselves picking a direction."
 claimB: "In ordinary isolated systems away from equilibrium, entropy overwhelmingly tends to rise towards the future."
 claimFraming: tension
 whatBreaks: "The contested choice is between treating the second law as only very likely, and explaining the one-way direction through the special state the universe began in."
