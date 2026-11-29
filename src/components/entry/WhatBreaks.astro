@@ -1,5 +1,6 @@
 ---
 import Linked from "~/components/Linked.astro"
+import HowItEnds from "~/components/home/HowItEnds.astro"
 import type { ArgumentData } from "~/data/entries"
 import { statuses } from "~/data/status"
 
@@ -24,4 +25,5 @@ const s = statuses[d.status]
   <p>
     <strong>{s.label}:</strong> <Linked text={d.statusNote} />
   </p>
+  <HowItEnds />
 </section>
