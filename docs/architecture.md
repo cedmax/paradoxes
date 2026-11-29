@@ -31,7 +31,7 @@ in `src/styles/global.css`. `~` maps to `/src`.
   from `md` up. With JavaScript unavailable, the disclosure starts open. A reset button clears
   the search and status/review filters, restores hidden variants, and returns focus to search.
   `q`, `status`, `variants=show`, `reviewed=1` and `chapter` query parameters preserve browsing
-  state. Typing replaces the current history entry; discrete filter/chapter choices push one.
+  state. Typing and chapter toggles replace the current history entry; discrete filter choices push one.
   Back/Forward and restored pages read the URL again. Canonicals remain query-free. Chip counts
   include the query and switches, independently of the selected status. A compact chapter
   directory links to chapter landing pages and is hidden while searching/filtering.
