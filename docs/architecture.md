@@ -16,8 +16,8 @@ in `src/styles/global.css`. `~` maps to `/src`.
 - `src/data/chapters.ts` — chapter ids, titles and blurbs. An entry's `chapter` must be one of
   these ids.
 - `src/data/status.ts` — status and simplification labels and definitions (shown on the site).
-- `src/data/claims.ts` — labels and joining words for an argument's claims, by status, `claimFraming`
-  and the optional `claimC`. Used by `ClaimsBand` and the search reveal on `EntryCard`.
+- `src/data/claims.ts` — labels and joining words for an argument's claims, by explicit `claimFraming`
+  or status defaults, with separate handling for `claimC`. Used by `ClaimsBand` and the search reveal on `EntryCard`.
 - `src/data/uniqueness.ts` — uniqueness labels and definitions. `uniquenessOf` derives an
   entry's kind from `relatedTo` and `variantOf` (neither means canonical), `anchorSlug` returns
   the slug it points to, and `anchorOf` resolves that anchor and fails the build if it is

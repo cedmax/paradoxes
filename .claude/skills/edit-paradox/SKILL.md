@@ -16,7 +16,7 @@ Treat "Paradoxes in plain words" as the editorial promise. Apply the global cons
   probability, sum or geometry to reach the answer, and `true` when numbers only set the scene.
   Judge the explanation, not the setup.
 
-Before finishing, verify that the two claims actually clash under the same assumptions, each
+Before finishing, verify that the claims actually clash under the same assumptions, each
 required field agrees about the wrong or contested premise, status and uniqueness are defensible,
 and the prose remains understandable without specialist background.
 
@@ -74,10 +74,9 @@ How to apply them:
   shown (two envelopes: no proper odds make the claim true); say the diagnosis is open in
   `statusNote` or `finePrint`. If there is no agreed error to point to, and every candidate fix
   carries a big cost, the entry is unreconciled (St Petersburg).
-- **disputed**: the two claims are the positions expert camps actually hold; each camp gives up
-  a different one (`newcombs-paradox.md` is the model). `whatBreaks`, `statusNote`, `whyWrong` and
-  `resolution` must not pick a side; phrase `whatBreaks` as the contested choice. Attribute
-  arguments to the people who make them and include replies where sources give them.
+- **disputed**: experts agree there is a real puzzle but disagree on which premise or inference
+  to give up. Display the claims that create the conflict; the positions section explains how
+  the camps resolve it. Only frame the claims as rival positions when they really are those positions.
 - **unreconciled**: every listed position carries a big, sourced cost. "None is widely accepted"
   is the unreconciled test; never use it to justify disputed.
 - Disputed and unreconciled entries need `positions` (2 to 4), each ending with its cost, all
@@ -129,7 +128,7 @@ enforces anchor integrity. Do not duplicate definitions here.
     failed premise is fine) or add a claim the entry's `sources` do not support.
 - When a body field (`setup`, `whyWrong`, `resolution`, `positions`, `finePrint`, `whatBreaks`,
   `statusNote`) mentions another entry, link it as `[shown text](entry-slug)`. The build fails on
-  an unknown slug. A link to an entry that is not published yet shows as plain text until it is. Never put links in `title`, `problem`, `claimA` or `claimB`.
+  an unknown slug. A link to an entry that is not published yet shows as plain text until it is. Never put links in `title`, `problem`, `claimA`, `claimB` or `claimC`.
 - `problem` is a question.
 - Political and religious entries take no side, including through word choice or which view
   gets the last word.
@@ -144,25 +143,27 @@ enforces anchor integrity. Do not duplicate definitions here.
   assumption both sides share ("endless time", "the same lives saved"). Without them the claims stop
   clashing.
 - Write the pair in parallel: same subject, opposite predicate, so the clash shows in few words.
-- **explained** and **defused**: `claimA` states the wrong premise that `whatBreaks` names, and
-  `claimB` states the fact that breaks it. **disputed** and **unreconciled**:
-  each claim is one camp's commitment; common ground goes in `setup`.
-- The site labels the claims by role (`src/data/claims.ts` is authoritative). Explained and
-  defused: "Seems true" / "Is true". Disputed: "One view" / "The other view". Unreconciled:
-  "Seems true" / "Also seems true". Never label a claim "Actually" or similar: it reads as
-  paternalistic.
-- A disputed claim is a camp's commitment with its reason, not a bare "X" and "not X". Write
-  "Voting can be rational, because the benefit reaches many people", not "Voting can be rational".
-- `claimFraming: model` suits a prediction set against an observation (plankton, Fermi, Olbers):
-  "Theory says" / "Observation shows". Use it only when claimB is an agreed observation; if the
-  observation itself is contested (Peto), keep the disputed labels.
-- Explained and defused: `claimA` is the claim that seems true and fails, `claimB` is shown as
-  "Is true", so it must be a plain fact. A value given by a special method is not an ordinary sum:
-  say "the method gives the value", not "the sum is".
-- `claimC` adds a third claim to a true triad: three claims that each seem true and cannot all
-  be (problem of evil, liar, sorites). All three are labelled "Seems true", so each camp can drop
-  a different one, which keeps religious and political entries neutral. Put the claim that
-  creates the clash last, and use it only when the third claim is a real premise, not a restatement.
+- Separate resolution status from the role of the displayed claims. The claims band presents the
+  conflict; the positions section presents the proposed answers. Do not rewrite a paradox into a
+  debate merely because its status is disputed.
+- Pair framing (`src/data/claims.ts` is authoritative):
+  - `correction` (default for explained and defused): "Seems true" / "Is true". ClaimA contains
+    the mistaken premise, and claimB is an established fact or result, with its scope stated.
+  - `tension` (default for disputed and unreconciled): "Seems true" / "Also seems true". Use for
+    jointly attractive but incompatible claims or arguments, even if their consequences are proved.
+  - `positions`: "One view" / "The other view", joined by "or". Opt in only for genuinely opposing
+    positions, with their reasons where needed to understand the conflict.
+  - `model`: "Theory says" / "Observation shows". Name the model or its assumptions, not an
+    unqualified scientific consensus; claimB must be an agreed observation. If the observation
+    itself is contested, keep it attributed or frame the competing accounts as positions.
+  - `expectation`: "We'd expect" / "What we find". Use for an expectation resting on uncertain
+    assumptions (Fermi) rather than an established model's prediction.
+- Any pair framing can override the status default without changing the status. Never label
+  a claim "Actually" or similar: it reads as paternalistic. A value assigned by a special
+  summation method is not an ordinary sum; name the method.
+- `claimC` adds a third genuine premise to a triad (problem of evil, liar, sorites). Omit
+  `claimFraming` for triads; the labels are all "Seems true", joined by "and", then "but".
+  Put the claim that creates the clash last. Do not add a restatement merely to fill a third slot.
 - Before keeping a pair, check that the claims clash under the same assumptions (for a scientific
   paradox, a prediction against an observation counts), and that the premise `whatBreaks` calls
   wrong appears in the claim.

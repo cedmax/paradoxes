@@ -9,10 +9,10 @@ noMaths: true
 order: 170
 sourcesVerified: true
 problem: "If the universe had already existed forever, why had it not run out of usable energy?"
-claimA: "Our universe has existed forever as a closed, unchanging system with a finite supply of usable energy."
+claimA: "An eternal, static universe with a finite supply of usable energy should already have run down."
 claimB: "The universe still contains usable energy."
 claimFraming: model
-whatBreaks: "The premise that the universe has always existed as an unchanged closed system with finite usable energy."
+whatBreaks: "The premise that our universe has always been an unchanged closed system with finite usable energy."
 statusNote: "the eternal, static-universe premise is not a description of the observed cosmos, and the thermodynamic argument does not refute every conceivable eternal model."
 setup: "If a closed system had always been running down, with no replenishment, it should have reached a state where no useful energy differences remain. Nineteenth-century accounts sometimes pictured the whole universe as eternal and unchanging."
 whyWrong: "Stars still shine and heat still flows. The observed universe has not reached the simple equilibrium expected if that old picture had held for an unlimited past."

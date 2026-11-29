@@ -1,32 +1,35 @@
 import type { Status } from "./status"
 
-// How the claims of an argument are labelled and joined. The labels follow the role the claims
-// play, so a reader is never told that a fact "also seems true".
-export type ClaimFraming = "model"
+export const claimFramings = ["tension", "correction", "positions", "model", "expectation"] as const
+type ClaimFraming = (typeof claimFramings)[number]
 
 type ClaimFields = { status: Status; claimFraming?: ClaimFraming; claimC?: string }
 
-export type ClaimLayout = {
+type ClaimLayout = {
   labels: string[]
   // The word between each pair of neighbouring claims, one fewer than the labels.
   joiners: string[]
 }
 
+// Status describes how the paradox ends; framing describes how its claims clash.
 export const claimLayout = ({ status, claimFraming, claimC }: ClaimFields): ClaimLayout => {
-  // A triad: three claims that each seem true but cannot all be, so no camp is named.
   if (claimC) {
-    return { labels: Array(3).fill("Seems true"), joiners: ["and", "but"] }
+    return { labels: ["Seems true", "Seems true", "Seems true"], joiners: ["and", "but"] }
   }
-  if (claimFraming === "model") {
-    return { labels: ["Theory says", "Observation shows"], joiners: ["but"] }
-  }
-  switch (status) {
-    case "explained":
-    case "defused":
+
+  const framing =
+    claimFraming ?? (status === "explained" || status === "defused" ? "correction" : "tension")
+
+  switch (framing) {
+    case "correction":
       return { labels: ["Seems true", "Is true"], joiners: ["but"] }
-    case "disputed":
+    case "positions":
       return { labels: ["One view", "The other view"], joiners: ["or"] }
-    case "unreconciled":
+    case "model":
+      return { labels: ["Theory says", "Observation shows"], joiners: ["but"] }
+    case "expectation":
+      return { labels: ["We'd expect", "What we find"], joiners: ["but"] }
+    case "tension":
       return { labels: ["Seems true", "Also seems true"], joiners: ["but"] }
   }
 }

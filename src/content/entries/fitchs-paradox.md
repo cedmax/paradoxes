@@ -17,8 +17,8 @@ simplification: light
 noMaths: true
 sourcesVerified: true
 problem: "If every truth could in principle be known, must every truth actually be known by someone at some time?"
-claimA: "Every truth could be known by someone at some time."
-claimB: "Some truths are never known by anyone, so not every truth could be known."
+claimA: "Every truth could in principle be known by someone."
+claimB: "Some truths are never actually known by anyone."
 whatBreaks: "Whether to give up unrestricted knowability or the ordinary logic that turns it into universal knowledge."
 statusNote: "if every truth could be known, every truth would be known. The camps deny that all truths are knowable, limit the claim to basic truths, or change the logic used in the proof."
 setup: "“Every truth could be known” sounds much weaker than “every truth is actually known by someone at some time”. It seems to leave room for truths that nobody ever knows. Fitch’s puzzle shows that, under familiar rules of logic, the first claim unexpectedly leads to the second."

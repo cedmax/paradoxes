@@ -8,7 +8,7 @@ noMaths: true
 order: 170
 sourcesVerified: true
 problem: "Why did France appear to have relatively little heart disease despite a diet high in saturated fat?"
-claimA: "High average saturated-fat consumption must produce a similarly high recorded rate of heart disease across countries."
+claimA: "A simple prediction from saturated-fat consumption alone puts countries with similarly high consumption at similarly high heart-disease risk."
 claimB: "French data have shown lower recorded heart-disease rates than that simple prediction, even with relatively high saturated-fat consumption."
 claimFraming: model
 whatBreaks: "Whether the reported national comparison undermines the diet-risk relationship or reflects other factors in the data."

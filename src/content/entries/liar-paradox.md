@@ -9,7 +9,7 @@ noMaths: true
 order: 10
 sourcesVerified: true
 problem: Is the sentence “This sentence is false” true or false?
-claimA: "Every sentence is true or false."
+claimA: "Every sentence is either true or false, but not both."
 claimB: "A sentence is true if what it says is right, and false if it isn't."
 claimC: "“This sentence is false” is a sentence, and it says of itself that it is false."
 whatBreaks: "Whether to restrict self-applied truth, allow gaps or allow contradictions. The proposals give up different parts of the ordinary rules."

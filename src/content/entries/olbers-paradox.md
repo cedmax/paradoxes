@@ -9,7 +9,7 @@ order: 10
 sourcesVerified: true
 reviewed: true
 problem: "If the universe is full of stars, why is the night sky dark?"
-claimA: "The universe has always existed, unchanging and full of stars, so every line of sight ends on a star."
+claimA: "In an eternal, static universe uniformly filled with stars, the night sky should be bright."
 claimB: "The night sky is dark."
 claimFraming: model
 whatBreaks: "The first claim: the picture of an unchanging universe, full of stars, that has always been there."

@@ -11,6 +11,7 @@ sourcesVerified: true
 problem: "Is the sentence “There will be a sea battle tomorrow” already true or false today?"
 claimA: "Every definite statement about tomorrow is already either true or false today."
 claimB: "A genuinely open future has statements about tomorrow that are not yet settled as true or false."
+claimFraming: positions
 whatBreaks: "Whether statements about choices not yet made can already possess definite truth values."
 statusNote: "on Ockham’s view tomorrow’s battle is already true or false without being inevitable. On Thomason’s branching view a statement is true now only if it holds on every possible future."
 setup: "Suppose two fleets might fight tomorrow, but the decision has not yet been made. A sentence about the battle looks as though it must already be true or false."
