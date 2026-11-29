@@ -1,16 +1,18 @@
 ---
 import type { CollectionEntry } from "astro:content"
+import Sources from "~/components/entry/Sources.astro"
 import { uniqueness, uniquenessOf } from "~/data/uniqueness"
 
 interface Props {
   // Related and variant entries that point at this one.
   echoes: CollectionEntry<"entries">[]
+  sources: CollectionEntry<"entries">["data"]["sources"]
   // The absolute URL of this entry, for the correction form.
   url: string
 }
 
 // The slot holds any card that comes before the lists (see WhatBreaks).
-const { echoes, url } = Astro.props
+const { echoes, sources, url } = Astro.props
 ---
 
 <aside class="flex grow basis-65 flex-col gap-6 lg:max-w-85" aria-label="About this entry">
@@ -43,6 +45,7 @@ const { echoes, url } = Astro.props
         </div>
       </details>
     )}
+    {sources.length > 0 && <Sources sources={sources} />}
   </div>
   <div class="flex flex-col gap-2">
     <a

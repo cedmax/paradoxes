@@ -2,7 +2,6 @@
 import type { CollectionEntry } from "astro:content"
 import FilterChip from "~/components/home/FilterChip.astro"
 import FilterSwitch from "~/components/home/FilterSwitch.astro"
-import HowItEnds from "~/components/home/HowItEnds.astro"
 import { countEntries } from "~/data/entries"
 import { statuses, statusKeys } from "~/data/status"
 
@@ -73,7 +72,6 @@ const counts = countEntries(Astro.props.entries)
           ))}
           <FilterChip filter="illusions" label="Illusions" count={counts.illusions} />
         </div>
-        <HowItEnds class="md:hidden" />
         <div class="flex flex-wrap items-center gap-x-8 gap-y-1 border-t-2 border-ink pt-4 md:mt-1 md:basis-full">
           <FilterSwitch
             id="hide-variants"
@@ -93,5 +91,3 @@ const counts = countEntries(Astro.props.entries)
     </details>
   </div>
 </section>
-<!-- On desktop the status definitions sit below the filter band, outside the disclosure. -->
-<HowItEnds class="px-gutter pt-6 max-md:hidden" />

@@ -6,7 +6,6 @@ import ArgumentBody from "~/components/entry/ArgumentBody.astro"
 import ClaimsBand from "~/components/entry/ClaimsBand.astro"
 import EntryHeader from "~/components/entry/EntryHeader.astro"
 import EntrySidebar from "~/components/entry/EntrySidebar.astro"
-import Sources from "~/components/entry/Sources.astro"
 import WhatBreaks from "~/components/entry/WhatBreaks.astro"
 import RecommendedEntries from "~/components/RecommendedEntries.astro"
 import { chapterById } from "~/data/chapters"
@@ -55,10 +54,9 @@ const isIllusion = d.format === "illusion"
         ) : (
           <ArgumentBody slug={entry.id} data={d} />
         )}
-        {d.sources.length > 0 && <Sources sources={d.sources} />}
       </article>
 
-      <EntrySidebar echoes={echoes} url={seo.url}>
+      <EntrySidebar echoes={echoes} sources={d.sources} url={seo.url}>
         {!isIllusion && <WhatBreaks data={d} />}
       </EntrySidebar>
       <div class="flex w-full flex-col gap-5 border-t-2 border-ink pt-8">

@@ -30,7 +30,7 @@ in `src/styles/global.css`. `~` maps to `/src`.
   The switch is disabled and off while a search is active, so search always includes variants.
   A second switch, "Only reviewed" (off by default), lists only entries with `reviewed: true`.
   It works with or without a search. Both switches sit in their own row below the status chips.
-  Filters and their definitions are in a native disclosure, initially closed below `md` and open
+  Filters are in a native disclosure, initially closed below `md` and open
   from `md` up. With JavaScript unavailable, the disclosure starts open. A reset button clears
   the search and status/review filters, restores hidden variants, and returns focus to search.
   `q`, `status`, `variants=show`, `reviewed=1` and `chapter` query parameters preserve browsing
@@ -53,7 +53,8 @@ in `src/styles/global.css`. `~` maps to `/src`.
 - `src/pages/entries/[slug].astro` — entry page. `src/pages/about.astro` — "How we write these".
   Entry introductions, claims and article all belong to the main landmark, reached by the shared
   keyboard skip link. The sidebar opens with each argument's assumption/status summary,
-  headed "The takeaway". Related/variant links remain available in a native disclosure.
+  headed "The takeaway", with the "How a paradox ends" definitions in a disclosure. Related/variant
+  links remain available in a native disclosure, and the sources follow them in the sidebar.
   Headings and vertical spacing are smaller on phones. Review/status/simplification badges link
   to their definitions.
   Article JSON-LD includes the actual entry OG image, without inventing authors or dates.

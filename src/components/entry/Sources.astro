@@ -8,8 +8,13 @@ interface Props {
 const { sources } = Astro.props
 ---
 
-<section class="gap-2! border-t-2 border-ink pt-6 text-base">
-  <div class="mono-label">Sources</div>
+<section
+  aria-labelledby="entry-sources"
+  class="flex flex-col gap-2 border-2 border-ink p-6 text-base"
+>
+  <h2 id="entry-sources" class="mono-label text-accent-deep">
+    Sources
+  </h2>
 
   <ul class="m-0 pl-5">
     {sources.map((src) => (
