@@ -51,7 +51,13 @@ const counts = countEntries(Astro.props.entries)
         Clear search and filters
       </button>
     </div>
-    <details id="entry-filters" open class="group/filters min-w-0 grow basis-160">
+    <!-- From md up the disclosure and its wrapper dissolve, so the chips share the search row and
+    the switches get their own full-width row underneath, as before the disclosure existed. -->
+    <details
+      id="entry-filters"
+      open
+      class="group/filters min-w-0 grow basis-160 md:contents md:[&::details-content]:contents"
+    >
       <summary class="flex min-h-11 cursor-pointer items-center gap-2 font-bold md:hidden">
         <span id="filter-summary">More filters</span>
         <span
@@ -61,7 +67,7 @@ const counts = countEntries(Astro.props.entries)
           ↓
         </span>
       </summary>
-      <div class="flex flex-col gap-4 max-md:pt-4">
+      <div class="flex flex-col gap-4 max-md:pt-4 md:contents">
         <div class="flex flex-wrap gap-2" id="chips">
           <FilterChip filter="all" label="All" count={counts.all} pressed />
           {statusKeys.map((k) => (
@@ -69,8 +75,8 @@ const counts = countEntries(Astro.props.entries)
           ))}
           <FilterChip filter="illusions" label="Illusions" count={counts.illusions} />
         </div>
-        <HowItEnds />
-        <div class="flex flex-wrap items-center gap-x-8 gap-y-1 border-t-2 border-ink pt-4">
+        <HowItEnds class="md:hidden" />
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-1 border-t-2 border-ink pt-4 md:mt-1 md:basis-full">
           <FilterSwitch
             id="hide-variants"
             label="Hide variants"
@@ -89,3 +95,5 @@ const counts = countEntries(Astro.props.entries)
     </details>
   </div>
 </section>
+<!-- On desktop the status definitions sit below the filter band, outside the disclosure. -->
+<HowItEnds class="px-gutter pt-6 max-md:hidden" />
