@@ -19,6 +19,7 @@ sourcesVerified: true
 problem: "You will be paid a million for intending tonight to drink a mild poison tomorrow, and you need not actually drink it. Can a rational person form that intention?"
 claimA: "A rational person cannot form the intention, because they know that once the money is paid they will have no reason to drink."
 claimB: "A rational person can form the intention and win the million."
+claimFraming: positions
 whatBreaks: "Experts split on how intention and reasons fit together: either an intention must rest on reasons to do the act, so the million is out of reach, or it can be rational to intend, and perhaps to do, something only because of the benefits of intending it."
 statusNote: "on Kavka’s view you cannot intend to drink with no reason to drink and substantial reasons not to, Gauthier and McClennen say drinking as planned is rational, and Mele says the intention can be rational without a reason to drink."
 setup: "An eccentric billionaire places a vial of toxin in front of you. Drinking it makes you painfully ill for a day but does no lasting harm. He will pay you one million dollars tomorrow morning if, at midnight tonight, you intend to drink the toxin tomorrow afternoon. A brain scanner will check your intention at midnight. You do not have to drink it. Once the money is in your account, you are free to change your mind. Outside aids such as hypnosis are ruled out. The philosopher Gregory Kavka set out the case in a short paper in the journal Analysis in 1983."

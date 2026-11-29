@@ -10,6 +10,7 @@ sourcesVerified: true
 problem: Should a tolerant society tolerate people who want to end tolerance?
 claimA: "The intolerant should be tolerated unless they pose a real danger or incite violence."
 claimB: "A tolerant society may claim the right to suppress movements that preach intolerance, by force if necessary."
+claimFraming: positions
 whatBreaks: "Whether tolerance should stop only at real danger and incitement, or earlier, at movements that preach intolerance. Experts split on which."
 statusNote: "the camps restrict movements preaching intolerance, require a reasonable threat to liberty, or allow only narrow exceptions such as incitement."
 setup: "A society protects people’s freedom to hold and express views they oppose. Some movements use that freedom to argue that others should lose it. Allowing them to grow may threaten tolerance. Restricting them seems to deny the freedom the society protects."

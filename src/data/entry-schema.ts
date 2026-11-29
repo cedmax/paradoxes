@@ -1,5 +1,6 @@
 import { z } from "astro/zod"
 import { chapterIds } from "./chapters.ts"
+import { claimFramings } from "./claims.ts"
 import { normaliseSearch } from "./search.ts"
 import { lastWord } from "./title.ts"
 
@@ -54,6 +55,10 @@ const argument = common.extend({
   status: z.enum(["explained", "defused", "disputed", "unreconciled"]),
   claimA: text,
   claimB: text,
+  // Optional third claim for a triad: three claims that each seem true but cannot all be.
+  claimC: text.optional(),
+  // Optional framing of the conflict, independent of its resolution status.
+  claimFraming: z.enum(claimFramings).optional(),
   // Sidebar: what assumption fails, and the status note.
   whatBreaks: text,
   statusNote: text,
@@ -74,6 +79,13 @@ const illusion = common.extend({
 export const entrySchema = z
   .discriminatedUnion("format", [argument, illusion])
   .superRefine((d, ctx) => {
+    if (d.format === "argument" && d.claimC && d.claimFraming) {
+      ctx.addIssue({
+        code: "custom",
+        message: "triads use their own framing; omit claimFraming",
+        path: ["claimFraming"],
+      })
+    }
     if (d.sourcesVerified && d.sources.length === 0) {
       ctx.addIssue({
         code: "custom",

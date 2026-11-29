@@ -42,7 +42,7 @@ const isIllusion = d.format === "illusion"
 >
   <main id="main-content" tabindex="-1">
     <EntryHeader entry={entry} anchor={anchorOf(entry, all)} />
-    {!isIllusion && <ClaimsBand claimA={d.claimA} claimB={d.claimB} />}
+    {!isIllusion && <ClaimsBand entry={d} />}
 
     <div class="px-gutter flex flex-wrap items-start gap-10 pt-8 pb-16 sm:gap-16 sm:pt-16 sm:pb-24">
       <article

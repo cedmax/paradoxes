@@ -19,6 +19,7 @@ sourcesVerified: true
 problem: "Pinocchio’s nose grows exactly when he says something false. What happens when he says “My nose is growing”?"
 claimA: "Pinocchio’s contradictory nose is a problem about truth itself, like the liar paradox."
 claimB: "Pinocchio’s contradictory nose is only an impossible story, with no new problem about truth itself."
+claimFraming: positions
 whatBreaks: "The disagreement is over whether the story reveals a problem about truth or merely describes something impossible."
 statusNote: "on Eldridge-Smith’s view his sentence is a liar paradox, since its truth decides whether his nose grows, on Beall’s an impossible story like the [barber paradox](barber-paradox)."
 setup: "In this version of the story, Pinocchio’s nose grows exactly when what he says is false. He says “My nose is growing”. If the nose grows, his statement is true, so the rule says it should not grow. If it does not grow, his statement is false, so it should grow."

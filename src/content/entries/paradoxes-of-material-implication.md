@@ -11,6 +11,7 @@ sourcesVerified: true
 problem: "How can a false claim logically imply absolutely anything?"
 claimA: "The everyday word “if” means no more than the truth rule used by classical logic."
 claimB: "The everyday word “if” means more than that truth rule, so the rule alone does not capture what people say."
+claimFraming: positions
 whatBreaks: "Whether everyday “if” can be explained by the classical truth rule plus conversational context, or requires a different kind of conditional."
 statusNote: "the camps are Grice’s view, which adds conversational expectations to the classical rule, and relevance logic, which demands a connection between the two parts."
 setup: "“If the moon is made of cheese, then two plus two is five” sounds absurd. Yet classical logic counts the complete conditional as true because its starting statement is false."

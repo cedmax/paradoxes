@@ -65,3 +65,16 @@ test("blank claims and source titles are rejected and review still requires veri
   assert(!entrySchema.safeParse({ ...published, sources: [{ title: " " }] }).success)
   assert(!entrySchema.safeParse({ ...draft, reviewed: true }).success)
 })
+
+test("claims support explicit pair framing or a triad, but not both", () => {
+  for (const claimFraming of ["tension", "correction", "positions", "model", "expectation"]) {
+    assert(entrySchema.safeParse({ ...published, claimFraming }).success)
+  }
+  assert(!entrySchema.safeParse({ ...published, claimFraming: "unknown" }).success)
+  assert(entrySchema.safeParse({ ...published, claimC: "A third premise." }).success)
+  assert(!entrySchema.safeParse({ ...published, claimC: " " }).success)
+  assert(
+    !entrySchema.safeParse({ ...published, claimC: "A third premise.", claimFraming: "model" })
+      .success,
+  )
+})
