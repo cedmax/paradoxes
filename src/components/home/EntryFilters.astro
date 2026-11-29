@@ -60,11 +60,9 @@ const counts = countEntries(Astro.props.entries)
     >
       <summary class="flex min-h-11 cursor-pointer items-center gap-2 font-bold md:hidden">
         <span id="filter-summary">More filters</span>
-        <span
-          aria-hidden="true"
-          class="transition-transform group-open/filters:rotate-180 motion-reduce:transition-none"
-        >
-          ↓
+        <span aria-hidden="true" class="font-mono">
+          <span class="group-open/filters:hidden">+</span>
+          <span class="hidden group-open/filters:inline">−</span>
         </span>
       </summary>
       <div class="flex flex-col gap-4 max-md:pt-4 md:contents">
