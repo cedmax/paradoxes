@@ -18,7 +18,7 @@ order: 170
 sourcesVerified: true
 problem: "An endless line of reapers, each killing a man only if no earlier reaper has, cannot exist. What does that show?"
 claimA: "Something can have infinitely many causes, with no first cause among them."
-claimB: "If endless chains of causes are possible, individually possible reapers can be combined into an endless line."
+claimB: "The reapers show that endless chains of causes cannot exist."
 whatBreaks: "Whether to rule out endless chains of causes, or reject the step from individually possible reapers to this impossible arrangement."
 statusNote: "the line is agreed to be impossible. Pruss and Koons conclude that endless chains of causes cannot exist, while Schmid and Malpass say parts that could each exist need not all exist together."
 setup: "A man is alive at noon. Infinitely many reapers stand ready. Each checks at their own time and instantly kills him if he is still alive. Nothing else can kill him. The 1pm reaper is preceded by one at 12:30, who is preceded by one at 12:15, and so on, each halving the delay after noon. There is no earliest reaper: for any reaper you pick, another checks sooner."
