@@ -139,16 +139,20 @@ const definitions: PathDefinition[] = [
   },
 ]
 
+// A step that is missing, unpublished or a variant is an editorial mistake: fail the build
+// rather than quietly dropping the whole path.
 export function readingPaths(all: CollectionEntry<"entries">[]) {
-  const available = new Map(
-    all.filter((entry) => !entry.data.variantOf).map((entry) => [entry.id, entry]),
-  )
-  return definitions.flatMap((path) => {
-    const steps = path.steps.flatMap(({ slug, reason }) => {
+  const available = new Map(all.map((entry) => [entry.id, entry]))
+  return definitions.map((path) => {
+    const steps = path.steps.map(({ slug, reason }) => {
       const entry = available.get(slug)
-      return entry ? [{ entry, reason }] : []
+      if (!entry)
+        throw new Error(`Reading path "${path.id}": "${slug}" is missing or unpublished`)
+      if (entry.data.variantOf)
+        throw new Error(`Reading path "${path.id}": "${slug}" is a variant`)
+      return { entry, reason }
     })
-    return steps.length === path.steps.length && steps.length >= 2 ? [{ ...path, steps }] : []
+    return { ...path, steps }
   })
 }
 

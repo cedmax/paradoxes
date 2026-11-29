@@ -112,8 +112,8 @@ Routes (`/entries/<slug>/`) are stable: never rename an entry file without addin
 ## Guided reading paths
 
 `src/data/reading-paths.ts` defines five short, ordered routes through existing entries. Each
-step has a reason connecting it to the path. Resolve steps against published non-variant entries;
-publish a path only when all its steps are available, preserving the editorial sequence. `/paths/` lists routes
+step has a reason connecting it to the path. Steps resolve against published non-variant entries;
+a missing, unpublished or variant step fails the build rather than hiding the path. `/paths/` lists routes
 and `/paths/<id>/` provides introductions, ordered steps, breadcrumbs and collection metadata.
 Entry links carry `?path=<id>`. `PathNavigation` offers the previous/next steps and a completion
 message, selecting only the requested path in the browser. Without JavaScript, memberships
