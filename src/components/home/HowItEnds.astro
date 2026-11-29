@@ -10,11 +10,9 @@ const { class: className } = Astro.props
 <details class:list={["group", className]}>
   <summary class="mono-label inline-flex min-h-11 cursor-pointer list-none items-center gap-2">
     How a paradox ends
-    <span
-      aria-hidden="true"
-      class="transition-transform group-open:rotate-180 motion-reduce:transition-none"
-    >
-      ↓
+    <span aria-hidden="true" class="font-mono">
+      <span class="group-open:hidden">+</span>
+      <span class="hidden group-open:inline">−</span>
     </span>
   </summary>
   <div class="flex max-w-225 flex-col gap-1.5 pt-2 text-base">

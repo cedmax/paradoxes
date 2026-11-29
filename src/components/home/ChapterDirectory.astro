@@ -12,11 +12,9 @@ const groups = groupByChapter(Astro.props.entries.filter(isListed))
   <summary class="flex min-h-11 cursor-pointer items-center gap-2 font-bold">
     Browse by chapter
     <span class="font-mono text-sm">({groups.length})</span>
-    <span
-      aria-hidden="true"
-      class="transition-transform group-open:rotate-180 motion-reduce:transition-none"
-    >
-      ↓
+    <span aria-hidden="true" class="font-mono">
+      <span class="group-open:hidden">+</span>
+      <span class="hidden group-open:inline">−</span>
     </span>
   </summary>
   <nav aria-label="Chapters" class="grid gap-3 pt-3 pb-5 sm:grid-cols-2 lg:grid-cols-3">
