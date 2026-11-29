@@ -1,8 +1,13 @@
 ---
 import { statuses, statusKeys } from "~/data/status"
+
+interface Props {
+  class?: string
+}
+const { class: className } = Astro.props
 ---
 
-<details class="group">
+<details class:list={["group", className]}>
   <summary class="mono-label inline-flex min-h-11 cursor-pointer list-none items-center gap-2">
     How a paradox ends
     <span
