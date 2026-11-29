@@ -9,7 +9,7 @@ order: 70
 sourcesVerified: true
 problem: Replace every plank of a ship, one at a time. Is it still the same ship?
 claimA: "Each swap leaves it the same ship."
-claimB: "If A is the same ship as B, and B is the same ship as C, A is the same ship as C."
+claimB: "If each ship is the same as the one before it, the last ship is the same as the first."
 claimC: "A ship with none of its original planks is not the original ship."
 whatBreaks: "Either the idea that a single swap never changes which ship it is, or the idea that a ship with none of its original planks is a different ship, has to go. Experts split on which."
 statusNote: "one view says continuity makes the repaired ship the original, another that losing any part ends the original at the first repair, a third that “same ship” has no single answer. Hobbes’s rebuilt ship splits them."

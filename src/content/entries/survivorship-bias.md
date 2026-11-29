@@ -19,7 +19,7 @@ noMaths: false
 sourcesVerified: true
 problem: "If the bombers that come back have bullet holes in some places and hardly any in others, where should the armour go?"
 claimA: "The damage on planes that came back showed where they needed protection."
-claimB: "Damage on returning planes excludes planes that were hit and failed to return, so the sample alone cannot establish where protection is needed."
+claimB: "Planes hit in other places didn’t come back, so the holes on returning planes show where a plane can be hit and survive."
 whatBreaks: "The assumption that the planes that came back are a fair sample of all the planes that were hit."
 statusNote: "the returning planes are not a fair sample, because the ones lost were lost to the very damage being studied. The reasoning is not in dispute, though the popular story is partly legend."
 setup: "In the Second World War, bombers came back from missions with bullet holes. Suppose the holes cluster on the body and wings, and there are few on the engines. It seems natural to add armour where the holes are."
