@@ -8,12 +8,13 @@ noMaths: true
 order: 170
 sourcesVerified: true
 problem: "How can an all-powerful, perfectly good God exist when suffering exists?"
-claimA: "If an all-powerful, all-knowing and perfectly good God exists, suffering cannot exist."
-claimB: "Suffering exists and could coexist with a God who has all three qualities."
-whatBreaks: "Whether the existence of suffering rules out a God who is all-powerful, all-knowing and perfectly good."
+claimA: "A God who is all-powerful, all-knowing and perfectly good would prevent suffering."
+claimB: "A God who is all-powerful, all-knowing and perfectly good exists."
+claimC: "Suffering exists."
+whatBreaks: "Whether perfect goodness requires preventing all suffering, or suffering instead counts as evidence against such a God."
 statusNote: "defenders such as Plantinga argue that God and suffering are logically compatible, while Rowe argues that apparently pointless suffering makes such a God less likely."
 setup: "The world contains terrible suffering, including suffering that appears undeserved. A perfectly good being would seem to want to prevent it, and an all-knowing, all-powerful being could seem able to do so."
-whyWrong: "Those claims look difficult to combine. One response says the suffering counts strongly against such a God. Another says goodness might permit some suffering for reasons people cannot fully see."
+whyWrong: "Taken together, the claims imply both that suffering exists and that it cannot exist. A possible justification for allowing suffering challenges the first claim. Even if the three qualities and suffering are logically compatible, apparently pointless suffering might still count as evidence against such a God."
 resolution:
   - "William Rowe argued that apparently pointless suffering provides evidence against a God who is all-powerful, all-knowing and perfectly good. This does not require proving that the combination is logically impossible."
   - "Alvin Plantinga offered a free-choice defence against a strict contradiction. Other defenders appeal to possible reasons that people cannot fully know. Critics reply that showing logical compatibility does not, by itself, explain the scale of actual suffering."

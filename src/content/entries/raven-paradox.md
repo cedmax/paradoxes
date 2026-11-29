@@ -6,8 +6,9 @@ status: disputed
 simplification: light
 order: 30
 problem: "Can a green apple be evidence that all ravens are black?"
-claimA: "A green apple gives no evidence that all ravens are black."
-claimB: "A green apple does count as evidence that all ravens are black."
+claimA: "Finding something that fits a general rule provides evidence for that rule."
+claimB: "Logically equivalent claims are supported by the same evidence."
+claimC: "Finding a green apple tells us nothing about whether all ravens are black."
 whatBreaks: "Whether to accept the apple as evidence or revise a rule about matching instances and equivalent claims."
 statusNote: "the popular answer, which weighs evidence by probability, says the apple can count, often by a tiny amount. Others let evidence support one wording of the rule but not its logical twin, or limit what counts as an instance."
 setup: "“All ravens are black” means the same as “Everything that is not black is not a raven”. A green apple matches the second rule: it is not black and not a raven. If a matching instance supports a rule, and equivalent rules share their evidence, the apple supports the claim about ravens."

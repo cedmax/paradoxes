@@ -19,6 +19,7 @@ sourcesVerified: true
 problem: "Why do some studies find that heavier patients with certain diseases die less often than patients of normal weight?"
 claimA: "Among people who already have certain diseases, the extra weight itself helps them survive."
 claimB: "The weight does not help; the lower death rate comes from who is studied and how weight is measured."
+claimFraming: positions
 whatBreaks: "Experts split over whether the lower death rate of heavier patients reflects something the weight does, or biases in who gets studied and how weight is measured."
 statusNote: "the camps are that some extra weight protects patients who are already ill, and that the comparison misleads through selection effects and crude measures of body size."
 setup: "Extra weight raises the risk of some diseases. Yet among patients who already have certain diseases, some studies find that heavier people die less often. Does their weight help them survive, or does the comparison make it look that way?"
