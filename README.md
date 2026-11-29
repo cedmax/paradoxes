@@ -30,8 +30,8 @@ pnpm test:browser
 
 The runner starts Astro preview on port 4173. Set `PLAYWRIGHT_CHROMIUM_EXECUTABLE` to an
 installed Chromium executable when needed. Failures retain screenshots and traces in
-`test-results/`; CI uploads the failure report. Tests cover search/history, filters, reading
-paths, keyboard access, illustration controls, reduced motion, the audio skip option and late
+`test-results/`; CI uploads the failure report. Tests cover search/history, filters, read-next
+links, keyboard access, illustration controls, reduced motion, the audio skip option and late
 analytics. They do not replace listening tests on physical devices.
 
 Production deployment reuses the same CI validation workflow, including browser checks, and

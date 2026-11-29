@@ -86,3 +86,14 @@ test("phone chapter toggles do not add Back steps", async ({ page }, testInfo) =
   await page.goBack()
   await expect(page).toHaveURL(/\/about\/$/)
 })
+
+test.describe("without JavaScript", () => {
+  test.use({ javaScriptEnabled: false })
+  test("starting points, filters and next reads remain available", async ({ page }) => {
+    await page.goto("/")
+    await expect(page.locator("#starter-entries a")).toHaveCount(3)
+    await expect(page.locator('[data-filter="explained"]')).toBeVisible()
+    await page.goto("/entries/monty-hall-problem/")
+    await expect(page.locator("#read-next a")).toHaveCount(3)
+  })
+})
