@@ -19,7 +19,7 @@ simplification: light
 noMaths: false
 sourcesVerified: true
 problem: "If a single vote almost never decides a large election, can it be rational to vote in order to change the result?"
-claimA: "Voting to change a large election is irrational if its tiny chance of deciding the result makes the expected benefit smaller than the cost."
+claimA: "Voting to change the result seems irrational when the tiny chance of deciding an election makes the expected benefit smaller than the cost."
 claimB: "Voting to change the result can be rational, because the benefit reaches many people or the voter helps cause it."
 claimFraming: positions
 whatBreaks: "Experts split on whether a tiny chance of deciding the result can outweigh the cost of voting, for instance when the voter counts the good the result does for others or values being one of its causes, or whether people who vote must have reasons other than changing the result."
