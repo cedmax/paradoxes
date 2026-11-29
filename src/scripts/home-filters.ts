@@ -196,7 +196,8 @@ for (const chapter of chapters) {
     openId = openId === id ? null : id
     chapterChoice = openId
     if (id && openId) writeOpen(id)
-    apply("push")
+    // Keep the chapter in the URL without adding a Back step for every accordion tap.
+    apply("replace")
     // Opening one closes the one above it, which would push the heading off screen.
     if (openId) {
       chapter.scrollIntoView({
