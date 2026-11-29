@@ -103,7 +103,7 @@ const chapterPicks: Record<ChapterId, Pick[]> = {
     },
     {
       slug: "inspection-paradox",
-      reason: "Find out why a typical wait can exceed the expected one.",
+      reason: "Find out why your average wait for a bus is longer than you'd expect.",
     },
   ],
   collective: [
