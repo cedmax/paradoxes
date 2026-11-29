@@ -8,6 +8,6 @@
   "ignoreDependencies": [
     "@fontsource/archivo",
     "@fontsource/jetbrains-mono",
-    "@fontsource-variable/jetbrains-mono"
+    "@emnapi/runtime"
   ]
 }
