@@ -5,23 +5,34 @@ searchTerms:
   ["Radford", "emotions toward fiction", "why we cry at films", "suspension of disbelief"]
 chapter: identity
 order: 100
-status: explained
+status: disputed
 simplification: light
 noMaths: true
 sourcesVerified: true
 problem: "How can people be truly moved by characters they know do not exist?"
-claimA: "A person can feel a real emotion for something only if they believe it truly exists."
-claimB: "People feel real emotions for fictional characters and events that they know are made up."
-whatBreaks: "The assumption that a real emotion needs a belief that its object exists."
-statusNote: "most current accounts reject the idea that real emotion requires belief that its object exists, and on one such account a vivid thought is enough. Some deny the feelings are real emotions."
-setup: "A reader cries when a character in a novel dies, though the reader knows the character never lived. The puzzle was put forward in a paper by Radford and Weston in 1975. It rests on three claims that each seem true. First, people feel emotions about characters and events that they know are fictional. Second, to be moved, people must believe that what they are moved by truly exists. Third, a person who takes a character to be fictional does not at the same time believe that the character is real. The three cannot all be true. Radford and Weston concluded that responses to fiction are irrational."
-whyWrong: "The second claim sounds like common sense. Fear of a snake seems to need a belief that the snake is there. That makes the rule look like part of what an emotion is. But the rule is too strong. People feel emotion about events that happened long ago, about things that might happen, and about fears they know are irrational. None of these involves a belief that the object is in front of them."
+claimA: "People feel genuine emotions towards fictional characters."
+claimB: "People do not believe that those characters really exist."
+claimC: "Genuine emotion towards something requires believing that it exists."
+whatBreaks: "Whether genuine emotion requires belief in its object, whether responses to fiction count as genuine emotions, or whether readers lack the relevant belief."
+statusNote: "many accounts reject the need to believe the object exists; others distinguish responses to fiction from ordinary emotions or challenge the claim about belief."
+setup: "A reader cries when a character in a novel dies, though the reader knows the character never lived. Colin Radford and Michael Weston discussed the puzzle in 1975. We seem to have genuine emotions about fictional characters, without believing they exist. Yet it seems natural to think that genuine emotion needs belief in its object. The three claims cannot all hold together."
+whyWrong: "Fear of a snake seems to require believing that it exists. But a vivid thought of something frightening can also make us afraid. Is the resulting feeling a genuine emotion directed at the imagined thing, or is something else going on?"
 resolution:
-  - "Most current accounts treat the second claim as the one that fails. It is now widely rejected, for the reasons above, and on several theories of emotion the paradox disappears. On thought theories, which Peter Lamarque, Noël Carroll and Robert Yanal have defended, a vivid thought about something is enough to produce a real emotion, with no belief that it exists."
-  - "So the first claim is true and the second is false. Reading fiction can produce real feelings."
-finePrint: "Other philosophers resolve it differently. Walton (1978) denied the first claim: readers feel something like emotions, which he called quasi-emotions, and do not truly fear a monster on the page. Alan Paskow denied the third by treating fictional characters as real in a way. Neuroscience studies have found weaker responses to things believed to be fictional, which suggests the difference is one of degree, not of kind."
+  - "Many accounts reject the requirement of belief. On thought theories, defended by Peter Lamarque and Noël Carroll among others, thinking vividly about something is enough to produce a genuine emotion."
+  - "Other responses distinguish some fictional responses from ordinary emotions, or question what readers believe while engaging with fiction. The dispute concerns which of the three claims should be qualified."
+positions:
+  - title: "Thought is enough"
+    body: "A vivid thought can produce a real emotion without belief that its object exists. Cost: the account must explain how emotions relate to their objects without that belief."
+  - title: "Not ordinary emotions"
+    body: "Walton treats responses such as fear of a fictional monster as quasi-emotions. Cost: this must explain why the experience seems so much like genuine fear."
+  - title: "Question the belief claim"
+    body: "Some accounts challenge what it means not to believe in a character while engaging with fiction. Cost: readers normally know the story is made up and do not act as if it really happened."
+finePrint: "Walton’s account need not deny every genuine emotion connected to fiction: the question is about emotions directed at fictional entities themselves. The formulations of the triad vary. Neuroscience studies can compare responses to real and fictional events, but a difference in intensity alone does not settle what counts as a genuine emotion."
 sources:
   - title: "Wikipedia: Paradox of fiction"
     url: "https://en.wikipedia.org/wiki/Paradox_of_fiction"
     note: "Source for the three claims, Radford and Weston (1975), the responses, and the neuroscience remark."
+  - title: "Stanford Encyclopedia of Philosophy: Emotional Responses to Fiction"
+    url: https://plato.stanford.edu/entries/fiction-emotion-response/
+    note: "Source for the standard triad and competing accounts of belief, thought and quasi-emotion."
 ---

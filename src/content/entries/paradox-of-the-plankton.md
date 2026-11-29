@@ -16,7 +16,7 @@ simplification: light
 noMaths: true
 sourcesVerified: true
 problem: "Dozens of kinds of phytoplankton share the same water and compete for the same few nutrients. Why has one not driven out the rest?"
-claimA: "The water stays uniform and steady until competition settles, so no more plankton species can survive than there are scarce resources they need."
+claimA: "In uniform, steady water at competitive equilibrium, no more species can coexist than there are limiting resources."
 claimB: "Dozens of plankton species survive together in the same water on only a few scarce resources."
 claimFraming: model
 whatBreaks: "The assumption that plankton live in a uniform, unchanging world where competition has settled."
