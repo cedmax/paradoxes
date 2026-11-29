@@ -213,13 +213,18 @@ const chapterPicks: Record<ChapterId, Pick[]> = {
   ],
 }
 
+// A pick that is missing, unpublished or a variant is an editorial mistake: fail the build
+// rather than quietly showing fewer cards.
 function resolve(picks: Pick[], all: Entry[], exclude?: string) {
   const available = new Map(all.map((entry) => [entry.id, entry]))
   return picks
-    .flatMap(({ slug, reason }) => {
+    .map(({ slug, reason }) => {
       const entry = available.get(slug)
-      return entry && entry.id !== exclude && !entry.data.variantOf ? [{ entry, reason }] : []
+      if (!entry) throw new Error(`Recommended entry "${slug}" is missing or unpublished`)
+      if (entry.data.variantOf) throw new Error(`Recommended entry "${slug}" is a variant`)
+      return { entry, reason }
     })
+    .filter(({ entry }) => entry.id !== exclude)
     .slice(0, 3)
 }
 
