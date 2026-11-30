@@ -16,6 +16,6 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [
-    sitemap({ filter: (page) => new URL(page).pathname !== "/corrections/thanks/" }),
+    sitemap({ filter: (page) => !new URL(page).pathname.startsWith("/corrections/") }),
   ],
 })

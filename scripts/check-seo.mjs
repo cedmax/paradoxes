@@ -153,6 +153,11 @@ for (const location of locations(sitemapIndex)) {
   }
 }
 
+for (const route of ["/corrections/", "/corrections/thanks/"]) {
+  const canonical = new URL(route, site).href
+  assert(pages.get(canonical)?.noindex, `${route}: must be noindex`)
+}
+
 const descriptions = new Set()
 for (const [canonical, page] of pages) {
   const path = `/${page.file.replace(/index\.html$/, "")}`
