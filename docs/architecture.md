@@ -79,9 +79,8 @@ in `src/styles/global.css`. `~` maps to `/src`.
 - `src/pages/corrections/index.astro` — static Netlify form for corrections, linked from the
   footer, About page and entry pages. An entry link pre-fills the page URL in the browser.
   Both the correction form and `corrections/thanks.astro` are always noindex and excluded from
-  the sitemap. Netlify form
-  detection must be enabled before deploying the form; optional email notifications are
-  configured in Netlify, not in this repository.
+  the sitemap. Netlify form detection must be enabled before deploying the form; optional email
+  notifications are configured in Netlify, not in this repository.
 - `src/components/PuzzleIllustration.astro` — loads `illustrations/setup/<slug>.astro` or
   `illustrations/explanation/<slug>.astro` based on placement. See the build-illustration skill.
 - `src/components/EntryCard.astro` — index card. It shows title, status, anchor link and
