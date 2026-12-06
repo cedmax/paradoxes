@@ -266,9 +266,6 @@ importers:
       '@typescript-eslint/parser':
         specifier: 8.74.0
         version: 8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
-      astro-eslint-parser:
-        specifier: 3.2.0
-        version: 3.2.0(supports-color@11.0.0)
       eslint:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
