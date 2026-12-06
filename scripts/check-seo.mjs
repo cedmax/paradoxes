@@ -13,7 +13,8 @@ const tags = (html, tag) => [...html.matchAll(new RegExp(`<${tag}\\b[^>]*>`, "g"
 const locations = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])
 const pages = new Map()
 
-for (const file of files.filter((file) => file.endsWith(".html"))) {
+// 404.html is served for missing pages, not a route of its own.
+for (const file of files.filter((file) => file.endsWith(".html") && file !== "404.html")) {
   const html = await readFile(resolve(dist, file), "utf8")
   const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1]
   assert(head, `${file}: missing head`)

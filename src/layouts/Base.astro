@@ -1,8 +1,8 @@
 ---
+import { Font } from "astro:assets"
+import { SITE_INDEXING } from "astro:env/server"
 import "../styles/global.css"
 import StructuredData from "~/components/StructuredData.astro"
-import archivoLatin from "@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2?url"
-import hankenLatin from "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url"
 
 interface Props {
   title: string
@@ -24,7 +24,7 @@ const {
 } = Astro.props
 const canonical = new URL(Astro.url.pathname, Astro.site)
 const ogImage = new URL(image, Astro.site)
-const noindex = pageNoindex || import.meta.env.SITE_INDEXING === "noindex"
+const noindex = pageNoindex || SITE_INDEXING === "noindex"
 const data = [
   ...(Astro.url.pathname === "/"
     ? [
@@ -50,9 +50,9 @@ const data = [
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    {[archivoLatin, hankenLatin].map((href) => (
-      <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
-    ))}
+    <Font cssVariable="--font-archivo" preload />
+    <Font cssVariable="--font-hanken-grotesk" preload />
+    <Font cssVariable="--font-jetbrains-mono" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
