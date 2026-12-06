@@ -48,7 +48,7 @@ jobs:
 
       - name: Formatting
         id: format
-        run: pnpm exec prettier --check .
+        run: pnpm format:check
         continue-on-error: true
 
       - name: Unused code
