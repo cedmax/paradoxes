@@ -1,3 +1,4 @@
+import { PREVIEW_UNVERIFIED, SITE_INDEXING } from "astro:env/server"
 import { getCollection, type CollectionEntry } from "astro:content"
 import { chapters, type Chapter } from "~/data/chapters"
 import { statusKeys } from "~/data/status"
@@ -15,8 +16,8 @@ export function getPublishedEntries() {
   return getCollection("entries", ({ data }) =>
     isPublishedEntry(data, {
       development: import.meta.env.DEV,
-      indexing: process.env.SITE_INDEXING,
-      previewUnverified: process.env.PREVIEW_UNVERIFIED,
+      indexing: SITE_INDEXING,
+      previewUnverified: PREVIEW_UNVERIFIED,
     }),
   )
 }

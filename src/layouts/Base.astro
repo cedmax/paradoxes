@@ -1,8 +1,8 @@
 ---
+import { Font, fontData } from "astro:assets"
+import { SITE_INDEXING } from "astro:env/server"
 import "../styles/global.css"
 import StructuredData from "~/components/StructuredData.astro"
-import archivoLatin from "@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2?url"
-import hankenLatin from "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url"
 
 interface Props {
   title: string
@@ -24,7 +24,7 @@ const {
 } = Astro.props
 const canonical = new URL(Astro.url.pathname, Astro.site)
 const ogImage = new URL(image, Astro.site)
-const noindex = pageNoindex || import.meta.env.SITE_INDEXING === "noindex"
+const noindex = pageNoindex || SITE_INDEXING === "noindex"
 const data = [
   ...(Astro.url.pathname === "/"
     ? [
@@ -40,6 +40,16 @@ const data = [
     : []),
   ...structuredData,
 ]
+// Preload only the latin file of the two text faces: Font's own preload
+// can't tell a local font's subsets apart. Each family lists its latin
+// file first in astro.config.ts, so it is the first entry here.
+const preloadedFonts = (["--font-archivo", "--font-hanken-grotesk"] as const).map(
+  (variable) => {
+    const url = fontData[variable]?.[0]?.src[0]?.url
+    if (!url) throw new Error(`No font file for ${variable}`)
+    return url
+  },
+)
 ---
 
 <!doctype html>
@@ -50,9 +60,12 @@ const data = [
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    {[archivoLatin, hankenLatin].map((href) => (
+    <Font cssVariable="--font-archivo" />
+    <Font cssVariable="--font-hanken-grotesk" />
+    {preloadedFonts.map((href) => (
       <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
     ))}
+    <Font cssVariable="--font-jetbrains-mono" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

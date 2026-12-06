@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "./fonts.css";
 
 @theme {
   --color-ink: #0a0a0a;
@@ -20,9 +19,9 @@
   --color-series-gold: #d7a13d;
   --color-series-green: #5d8560;
   --color-stroke: #272622;
-  --font-display: "Archivo Variable", system-ui, sans-serif;
-  --font-body: "Hanken Grotesk Variable", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --font-display: var(--font-archivo);
+  --font-body: var(--font-hanken-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
   --spacing-gutter: clamp(20px, 3.5vw, 48px);
 }
 
