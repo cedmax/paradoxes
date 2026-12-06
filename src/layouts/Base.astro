@@ -1,5 +1,5 @@
 ---
-import { Font } from "astro:assets"
+import { Font, fontData } from "astro:assets"
 import { SITE_INDEXING } from "astro:env/server"
 import "../styles/global.css"
 import StructuredData from "~/components/StructuredData.astro"
@@ -40,6 +40,16 @@ const data = [
     : []),
   ...structuredData,
 ]
+// Preload only the latin file of the two text faces: Font's own preload
+// can't tell a local font's subsets apart. Each family lists its latin
+// file first in astro.config.ts, so it is the first entry here.
+const preloadedFonts = (["--font-archivo", "--font-hanken-grotesk"] as const).map(
+  (variable) => {
+    const url = fontData[variable]?.[0]?.src[0]?.url
+    if (!url) throw new Error(`No font file for ${variable}`)
+    return url
+  },
+)
 ---
 
 <!doctype html>
@@ -50,8 +60,11 @@ const data = [
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    <Font cssVariable="--font-archivo" preload />
-    <Font cssVariable="--font-hanken-grotesk" preload />
+    <Font cssVariable="--font-archivo" />
+    <Font cssVariable="--font-hanken-grotesk" />
+    {preloadedFonts.map((href) => (
+      <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
+    ))}
     <Font cssVariable="--font-jetbrains-mono" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

@@ -18,6 +18,7 @@ export default defineConfig({
   // The pinned @fontsource-variable weight-axis files, latin and latin-ext only
   // (the content needs nothing else). Fontsource's API would serve Archivo's
   // larger wght+wdth file instead.
+  // Each family lists its latin file first: Base.astro preloads that one.
   fonts: [
     {
       provider: fontProviders.local(),
@@ -26,30 +27,6 @@ export default defineConfig({
       fallbacks: ["system-ui", "sans-serif"],
       options: {
         variants: [
-          {
-            src: ["@fontsource-variable/archivo/files/archivo-latin-ext-wght-normal.woff2"],
-            weight: "100 900",
-            style: "normal",
-            unicodeRange: [
-              "U+0100-02BA",
-              "U+02BD-02C5",
-              "U+02C7-02CC",
-              "U+02CE-02D7",
-              "U+02DD-02FF",
-              "U+0304",
-              "U+0308",
-              "U+0329",
-              "U+1D00-1DBF",
-              "U+1E00-1E9F",
-              "U+1EF2-1EFF",
-              "U+2020",
-              "U+20A0-20AB",
-              "U+20AD-20C0",
-              "U+2113",
-              "U+2C60-2C7F",
-              "U+A720-A7FF",
-            ],
-          },
           {
             src: ["@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2"],
             weight: "100 900",
@@ -76,20 +53,8 @@ export default defineConfig({
               "U+FFFD",
             ],
           },
-        ],
-      },
-    },
-    {
-      provider: fontProviders.local(),
-      name: "Hanken Grotesk",
-      cssVariable: "--font-hanken-grotesk",
-      fallbacks: ["system-ui", "sans-serif"],
-      options: {
-        variants: [
           {
-            src: [
-              "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-ext-wght-normal.woff2",
-            ],
+            src: ["@fontsource-variable/archivo/files/archivo-latin-ext-wght-normal.woff2"],
             weight: "100 900",
             style: "normal",
             unicodeRange: [
@@ -112,6 +77,16 @@ export default defineConfig({
               "U+A720-A7FF",
             ],
           },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.local(),
+      name: "Hanken Grotesk",
+      cssVariable: "--font-hanken-grotesk",
+      fallbacks: ["system-ui", "sans-serif"],
+      options: {
+        variants: [
           {
             src: [
               "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2",
@@ -140,21 +115,11 @@ export default defineConfig({
               "U+FFFD",
             ],
           },
-        ],
-      },
-    },
-    {
-      provider: fontProviders.local(),
-      name: "JetBrains Mono",
-      cssVariable: "--font-jetbrains-mono",
-      fallbacks: ["ui-monospace", "monospace"],
-      options: {
-        variants: [
           {
             src: [
-              "@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-ext-wght-normal.woff2",
+              "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-ext-wght-normal.woff2",
             ],
-            weight: "100 800",
+            weight: "100 900",
             style: "normal",
             unicodeRange: [
               "U+0100-02BA",
@@ -176,6 +141,16 @@ export default defineConfig({
               "U+A720-A7FF",
             ],
           },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.local(),
+      name: "JetBrains Mono",
+      cssVariable: "--font-jetbrains-mono",
+      fallbacks: ["ui-monospace", "monospace"],
+      options: {
+        variants: [
           {
             src: [
               "@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
@@ -202,6 +177,32 @@ export default defineConfig({
               "U+2215",
               "U+FEFF",
               "U+FFFD",
+            ],
+          },
+          {
+            src: [
+              "@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-ext-wght-normal.woff2",
+            ],
+            weight: "100 800",
+            style: "normal",
+            unicodeRange: [
+              "U+0100-02BA",
+              "U+02BD-02C5",
+              "U+02C7-02CC",
+              "U+02CE-02D7",
+              "U+02DD-02FF",
+              "U+0304",
+              "U+0308",
+              "U+0329",
+              "U+1D00-1DBF",
+              "U+1E00-1E9F",
+              "U+1EF2-1EFF",
+              "U+2020",
+              "U+20A0-20AB",
+              "U+20AD-20C0",
+              "U+2113",
+              "U+2C60-2C7F",
+              "U+A720-A7FF",
             ],
           },
         ],
